@@ -49,4 +49,4 @@ footer{margin:20px 5vw 24px;text-align:center;padding:20px;color:var(--muted);fo
 .recensione p{margin-top:6px}
 .recensione .autore{font-size:.9rem;color:var(--muted);margin-top:14px}
 .nota{font-size:.85rem;color:var(--muted);font-style:italic;margin-top:32px}
-body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(rgba(203,191,177,.74),rgba(188,174,158,.84)),url(img/sfondo.jpg) center/cover no-repeat}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(rgba(203,191,177,.74),rgba(188,174,158,.84)),url(img/sfondo-mare.jpg) center/cover no-repeat}
