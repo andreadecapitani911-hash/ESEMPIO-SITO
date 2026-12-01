@@ -30,6 +30,7 @@ function pagina({ titolo, prefisso, attivo, corpo }) {
 <a href="${p}servizi.html">Servizi</a>
 <a href="${p}portfolio.html">Portfolio</a>
 <a href="${p}chi-sono.html">Chi sono</a>
+<a href="${p}recensioni.html">Recensioni</a>
 <a${attivo ? ' class="attivo"' : ''} href="${p}blog.html">Blog</a>
 <a href="${p}contatti.html">Contatti</a>
 </nav>
